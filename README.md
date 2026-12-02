@@ -1,1 +1,1 @@
-# MyWebGame
+# MyWebGame funny game
